@@ -1,4 +1,3 @@
-# PesaLib
 Welcome to the PesaLib wiki!  
 
 PesaLib is an unofficial NodeJS library for [M-Pesa](https://www.safaricom.co.ke/personal/m-pesa).
