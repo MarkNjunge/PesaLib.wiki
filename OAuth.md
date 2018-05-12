@@ -1,5 +1,3 @@
-# OAuth
-
 Generates an OAuth access token to access other APIs.
 
 API url: https://developer.safaricom.co.ke/oauth/apis/get/generate-1  
